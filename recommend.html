@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Music Archive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">My Music Archive
+</a>
+<nav>
+<a href="index.html">홈</a>
+<a href="music.html">노래 구경</a>
+<a href="recommend.html" aria-current="page">오늘의 노래 추천</a>
+<a href="about.html">나의 음악 이야기</a>
+</nav>
+</header>
+<main>
+<div class="page-intro">
+<small>02 / 오늘의 노래 추천.</small>
+<h1 class="heading">DISCOVER<span>.</span></h1>
+</div>
+<p>지금의 기분에 어울리는 한 곡을 만나보세요.</p>
+<section class="feature">
+<div class="cover" id="recommendCover">♫</div>
+<div>
+<h2 id="result">
+</h2>
+<p id="description">
+</p>
+<a id="recommendLink" target="_blank" rel="noopener">유튜브에서 들어보기 ↗</a>
+</div>
+</section>
+<button onclick="recommend()">다른 노래 추천받기</button> <button onclick="recommend('기분 전환')">기분 전환</button> <button onclick="recommend('조용한 밤')">조용한 밤</button> <button onclick="recommend('위로')">위로</button>
+</main>
+<footer>MY MUSIC ARCHIVE &nbsp; · &nbsp; GitHub 저장소: 배포 후 주소 입력 예정</footer>
+<script src="script.js">
+</script>
+</body>
+</html>

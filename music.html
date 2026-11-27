@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Music Archive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">My Music Archive
+</a>
+<nav>
+<a href="index.html">홈</a>
+<a href="music.html" aria-current="page">노래 구경</a>
+<a href="recommend.html">오늘의 노래 추천</a>
+<a href="about.html">나의 음악 이야기</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div class="page-intro">
+<small>01 / 노래 구경.</small>
+<h1 class="heading">MUSIC COLLECTION<span>.</span></h1>
+</div>
+<p>가수와 장르를 선택해 보세요.</p>
+<label>가수 <select id="artist" onchange="showSongs()">
+<option>전체</option>
+<option>KiiiKiii</option>
+<option>IVE</option>
+<option>ILLIT</option>
+<option>Hearts2Hearts</option>
+<option>박소은</option>
+<option>이승윤</option>
+<option>LUCY</option>
+<option>ONEWE</option>
+</select>
+</label> <label>장르 <select id="genre" onchange="showSongs()">
+<option>전체</option>
+<option>케이팝</option>
+<option>발라드</option>
+<option>인디</option>
+<option>밴드</option>
+</select>
+</label>
+</section>
+<section>
+<small>직접 고른 앨범 커버와 곡 소개입니다. 듣기 버튼을 누르면 유튜브 검색 결과로 이동합니다.</small>
+</section>
+<section id="songs">
+</section>
+</main>
+<footer>MY MUSIC ARCHIVE &nbsp; · &nbsp; GitHub 저장소: 배포 후 주소 입력 예정</footer>
+<script src="script.js">
+</script>
+</body>
+</html>

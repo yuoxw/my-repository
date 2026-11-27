@@ -1,0 +1,143 @@
+* { box-sizing: border-box; }
+ body { margin: 0; font-family: Arial, sans-serif; color: #253b59; background: #f5f8fc; }
+ header, footer { background: white; padding: 24px; text-align: center; }
+ nav a { display: inline-block; margin: 8px; color: #253b59; }
+ main { max-width: 900px; margin: auto; padding: 24px; min-height: 70vh; }
+ section, article { background: white; border: 1px solid #dce6f3; border-radius: 14px; padding: 22px; margin-bottom: 16px; }
+ .hero { background: #e8eef7; }
+ img { width: 100%; max-height: 240px; object-fit: cover; border-radius: 12px; }
+ button, select { font: inherit; padding: 10px; margin: 5px 0; border: 1px solid #aabed9; border-radius: 8px; }
+ button { background: #426b9f; color: white; cursor: pointer; }
+  a { color: #365e94; }
+ .song { display: flex; justify-content: space-between; align-items: center; gap: 12px; border-bottom: 1px solid #e8eef7; padding: 12px 0; }
+ small { color: #526783; }
+ footer { background: #253b59; color: white; }
+
+.cover { flex: 0 0 76px; height: 76px; display: grid; place-items: center; background: #e8eef7; color: #7798c9; border-radius: 10px; font-size: 28px; }
+ .songinfo { flex: 1; min-width: 0; }
+ .songinfo small { display: block; margin-top: 5px; }
+ .songinfo p { margin: 6px 0; line-height: 1.6; }
+ .song a { flex-shrink: 0; }
+ button:hover { background: #253b59; }
+ @media(max-width: 480px) { main { padding: 12px; }
+ section { padding: 15px; }
+ .cover { flex-basis: 48px; height: 48px; }
+ }
+
+.cover img { width: 100%; height: 100%; object-fit: cover; border-radius: 7px; }
+  
+body{background:#f8fafc;color:#182d46}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:1px solid #dbe4ef;padding:22px 5%}
+.brand{font-weight:bold;text-decoration:none;font-size:21px;color:#182d46}
+.brand span{font-size:12px;color:#7798c9}
+nav a{text-decoration:none;font-size:14px}
+main{max-width:1100px;padding:36px 24px}
+footer{background:#e3ebf5;color:#253b59;font-size:12px;letter-spacing:1px}
+.landing{position:relative;min-height:590px;background:white;border:1px solid #dbe4ef;padding:44px;overflow:hidden}
+.intro{position:relative;z-index:1;pointer-events:none}
+.intro small{letter-spacing:2px;font-size:11px}
+.intro h1{font-size:clamp(40px,6vw,76px);line-height:1.12;margin:24px 0;letter-spacing:-4px}
+.intro h1 span{color:#7798c9}
+.intro p{line-height:1.8;color:#65758b}
+.records{position:relative;height:300px;margin-top:-65px}
+.record{position:absolute;width:190px;height:190px;border-radius:50%;display:grid;place-items:center;text-decoration:none;color:#fff;transition:transform .2s}
+.record:hover{transform:translateY(-7px)}
+.record span{display:grid;place-content:center;text-align:center;width:112px;height:112px;border-radius:50%;background:#e4edf8;color:#253b59;font-weight:bold;font-size:14px;line-height:1.45}
+.record b{font-size:16px}
+.r1{left:7%;top:115px}
+.r2{right:9%;top:-80px;width:220px;height:220px}
+.r2 span{background:#a9c6e7;width:130px;height:130px}
+.r3{left:49%;top:125px;width:175px;height:175px}
+.r3 span{background:#c9d9ea}
+.bottomline{border-top:1px solid #dbe4ef;padding-top:20px;margin-top:32px;font-size:11px;letter-spacing:1px;color:#65758b;display:flex;justify-content:space-between}
+.heading{font-size:42px;letter-spacing:-2px}
+.feature{display:flex;gap:30px;align-items:center;padding:30px}
+.feature .cover{flex-basis:240px;height:240px}
+.hero{background:transparent;border:0;padding:0}
+.song{padding:18px 0}
+.cover{flex-basis:90px;height:90px}
+button{border-radius:4px}
+ @media(max-width:700px){.landing{padding:24px;min-height:0}
+.intro h1{letter-spacing:-2px}
+.records{margin-top:20px;height:340px}
+.record{width:135px;height:135px}
+.record span,.r2 span{width:90px;height:90px;font-size:12px}
+.r1{left:0;top:75px}
+.r2{right:0;top:0}
+.r3{left:42%;top:190px}
+.bottomline{gap:12px}
+.feature{flex-direction:column;align-items:stretch}
+.feature .cover{width:100%;height:230px;flex-basis:auto}
+.heading{font-size:32px}
+}
+
+
+/* 현재 페이지와 마우스를 올린 메뉴를 구분합니다. */
+nav a { padding: 9px 14px; margin: 2px; border-radius: 20px; transition: background-color .2s, color .2s; }
+
+nav a:hover, nav a:focus-visible { background: #e1ebfa; color: #254c87; }
+
+nav a[aria-current="page"] { background: #254c87; color: white; }
+
+/* 음반 대신 단순한 원형 메뉴를 사용합니다. */
+.record { background: #e0eafa; color: #253b59; box-shadow: none; border: 1px solid #c7d9ef; transition: transform .2s, background-color .2s, color .2s; }
+
+.record span, .r2 span, .r3 span { background: transparent; color: inherit; width: auto; height: auto; border-radius: 0; }
+
+.r2 { background: #315b99; color: white; border-color: #315b99; }
+
+.r3 { background: #f0f5fc; }
+
+.record:hover, .record:focus-visible { background: #183b70; color: white; transform: translateY(-5px); }
+
+.intro h1 { letter-spacing: -3px; }
+
+
+.songinfo p,#description{white-space:pre-line}
+
+
+.page-intro{padding:25px 0 34px}
+.page-intro .heading{font-size:clamp(38px,6vw,68px);margin:12px 0;letter-spacing:-3px}
+.page-intro .heading span{color:#7798c9}
+.about p{line-height:1.85}
+.about section{padding:30px;margin-bottom:24px}
+.about h2{margin:12px 0 18px;letter-spacing:-1px}
+.taste{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
+.taste-art{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.taste-art .cover{width:100%;height:auto;aspect-ratio:1}
+.taste-art img{max-height:none}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tags span{background:#e8eff9;padding:8px 12px;border-radius:20px;font-size:12px}
+.repeat-row{display:flex;gap:24px;align-items:center}
+.repeat-row .cover{flex-basis:150px;height:150px}
+.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.video-grid article{padding:0;border:0;margin:0}
+.video-grid h3{font-size:16px}
+.video-grid p{font-size:14px;color:#526783}
+@media(max-width:650px){.taste,.video-grid{grid-template-columns:1fr}
+.about section{padding:20px}
+.repeat-row{align-items:flex-start}
+.repeat-row .cover{flex-basis:85px;height:85px}
+}
+
+
+.music-video {width:100%;aspect-ratio:16/9;border:0;border-radius:8px;}
+ .repeat-row + .repeat-row {margin-top:18px;}
+ .video-grid article {min-width:0;}
+ @media(max-width:700px){.video-grid{grid-template-columns:1fr;}
+}
+
+
+.music-video { display:block; height:auto; min-height: 0; }
+
+.video-note {font-size:14px;color:#526783;}
+
+
+.video-grid .music-video { object-fit: cover; }
+.video-grid h3 a { color: #315b99; text-decoration: underline; }
+
+/* 세 하위 페이지의 제목 스타일을 통일합니다. */
+.page-intro { padding: 25px 0 0; }
+.page-intro small { color: #7798c9; font-size: 12px; letter-spacing: 1px; }
+.page-intro .heading { font-size: clamp(38px, 6vw, 68px); font-weight: bold; margin: 12px 0; letter-spacing: -3px; }
+.page-intro .heading span { color: #7798c9; }
